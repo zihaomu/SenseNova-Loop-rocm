@@ -1,5 +1,7 @@
 # SenseNova-Loop-9B
 
+**ROCm fork** · [SenseNova-Loop-9B 的 R9700 单卡实测看板](docs/r9700_rocm_CN.md)
+
 <p align="center">
   <a href="./README.md">English</a> | <strong>简体中文</strong>
 </p>

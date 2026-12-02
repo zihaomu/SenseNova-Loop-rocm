@@ -1,5 +1,7 @@
 # SenseNova-Loop-9B
 
+**ROCm fork** · [Single-R9700 results for SenseNova-Loop-9B](docs/r9700_rocm.md)
+
 <p align="center">
   <strong>English</strong> | <a href="./README_CN.md">简体中文</a>
 </p>
